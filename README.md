@@ -19,7 +19,7 @@ Coordino le affissioni in tutta la Sicilia occidentale: più di 60 campagne ogni
 ## Cosa fa
 
 **🗓️ Squadre**
-Dal file della campagna ai fogli per ogni squadra, in PDF ed Excel. Promemoria salvati online e condivisi con i colleghi.
+Dal file della campagna ai fogli per ogni squadra, in PDF ed Excel. Il promemoria è una bacheca con una colonna per squadra, una quattordicina alla volta (aperta, chiusa e archiviata, con il prospetto in Excel), e le mail per le squadre sono pronte per Outlook.
 
 ![Squadre](sito/pianificazione.webp)
 
@@ -44,7 +44,7 @@ Parto dagli spazi liberi e dai luoghi che contano per il cliente: collezioni di 
 ![Mappe intelligenti](sito/mappa-intelligente.webp)
 
 **📋 Espletamento**
-Dal file dei tabulati l'elenco degli ordini da seguire, con gli stati a colori: Incompleto, Primo invio, Inviato, Completo. Si condivide con i colleghi: possono solo vedere o anche modificare.
+Dal file dei tabulati l'elenco degli ordini da seguire, con gli stati a colori: Da iniziare, Incompleto, Inviato incompleto, Inviato. Filtri per agente e soggetto; si condivide con i colleghi: possono solo vedere o anche modificare.
 
 ![Espletamento](sito/espletamento.webp)
 
@@ -54,9 +54,19 @@ Il parco sempre aggiornato: chi è libero e chi è occupato, con codice, ubicazi
 ![Parchi impianti](sito/parchi.webp)
 
 **🧪 Clienti**
-Il testo del progetto scritto con l'AI, da rileggere, e la brochure: da stampare (A4, A3, pieghevole) o in PDF da mandare per mail, con mappa interattiva ed Excel.
+Il testo del progetto scritto con l'AI, da rileggere, e la brochure, in sei passi: da stampare (A4, A3, pieghevole) o in PDF da mandare per mail, con mappa interattiva ed Excel.
 
 ![Clienti](sito/progetto.webp)
+
+**✨ Pagina web**
+Al cliente arriva un link a una pagina animata: gli impianti si accendono e disegnano la città, le infografiche si muovono, la mappa interattiva ha un bottone per ogni mezzo e l'elenco delle posizioni si sfoglia e si cerca.
+
+![Pagina web](sito/pagina-web.webp)
+
+**👻 GhostKit**
+Il kit con tutti gli strumenti a portata di mano: agenda (calendario, promemoria che si ripetono, conto alla rovescia, rubrica, anche dentro Google Calendar), attività come su una bacheca con etichette e assegnazioni, note e testi pronti, pause e letture ad alta voce. Agenda e attività si condividono con un collega.
+
+![GhostKit](sito/ghostkit.webp)
 
 ## Come l'ho fatta
 
@@ -71,18 +81,18 @@ Il testo del progetto scritto con l'AI, da rileggere, e la brochure: da stampare
 | Database | PostgreSQL su Supabase (server nell'Unione europea) |
 | AI | modelli Google Gemini |
 | Mappe | MapLibre, OpenFreeMap e OpenStreetMap |
+| Calendario | file iCal da aggiungere a Google Calendar |
 | Meteo | dati MET Norway (Istituto meteorologico norvegese) |
 | Documenti | PDF ed Excel creati nel browser |
 | Online | Render, con una versione di prova e una vera |
-| Automazioni | GitHub Actions: sveglia del server e copia di sicurezza del database |
+| Automazioni | GitHub Actions (avviate anche da cron-job.org): sveglia del server e copia di sicurezza del database |
 | Account | accesso con approvazione, permessi, privacy e termini d'uso (GDPR) |
 
 Tutto gira su servizi gratuiti. Il codice resta privato.
 
 ## Cosa arriva
 
-- note personali che seguono l'account
-- …e qualche idea che bolle in pentola
+- …qualche idea che bolle in pentola
 
 ---
 
