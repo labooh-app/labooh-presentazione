@@ -12,60 +12,58 @@ Vuoi usarla quando apre? Lascia la tua richiesta su [labooh-app.onrender.com](ht
 
 ![Labooh](sito/anteprima-link.png)
 
-**Indice:** [🗓️ Squadre](#squadre) · [🚚 Giri di affissione](#giri-di-affissione) · [🌦️ Meteo](#meteo) · [📍 Posizioni](#posizioni) · [🗺️ Mappe intelligenti](#mappe-intelligenti) · [📋 Espletamento](#espletamento) · [🪧 Parchi impianti](#parchi-impianti) · [🧪 Clienti](#clienti) · [✨ Pagina web](#pagina-web) · [👻 GhostKit](#ghostkit) · [Come l'ho fatta](#come-lho-fatta)
-
 ## Il problema
 
 Coordino le affissioni in tutta la Sicilia occidentale: più di 60 campagne ogni 14 giorni, sei squadre, agenti e uffici da tenere insieme. Molte ore se ne andavano tra Excel, telefonate e fogli per le squadre. Invisibile ma sempre al lavoro: Labooh fa questo lavoro in pochi minuti.
 
 ## Cosa fa
 
-### Squadre
+**🗓️ Squadre**
 Dal file della campagna ai fogli per ogni squadra, in PDF ed Excel. Il promemoria è una bacheca con una colonna per squadra, una quattordicina alla volta (aperta, chiusa e archiviata, con il prospetto in Excel), e le mail per le squadre sono pronte per Outlook.
 
 ![Squadre](sito/pianificazione.webp)
 
-### Giri di affissione
+**🚚 Giri di affissione**
 Organizzo e pianifico i giri di affissione, per ottimizzare l'espletamento e garantire puntualità su tutti i comuni. Scelgo in che giorno andare in ogni comune, le campagne si dividono da sole e posso ritoccarle a mano. Escono i tabulati per ogni giro e il riepilogo di poster e manifesti.
 
 ![Giri di affissione](sito/giri.webp)
 
-### Meteo
+**🌦️ Meteo**
 Il meteo dei giri a colpo d'occhio: per ogni comune un semaforo verde, giallo o rosso sulle 24 ore (si lavora la sera e la mattina presto), per pioggia e raffiche di vento. Il bollettino di 3 o 5 giorni si manda alle squadre come cartolina PDF o pagina interattiva con la cartina, e i siti di fiducia sono a un clic.
 
 ![Meteo](meteo.webp)
 
-### Posizioni
+**📍 Posizioni**
 Elenco degli impianti con la mappa, in PDF. Trova da sola i punti sbagliati: in mare, fuori dal comune o doppi.
 
-![Posizioni](sito/note-posizioni.webp)
+![Posizioni](sito/mappe.webp)
 
-### Mappe intelligenti
+**🗺️ Mappe intelligenti**
 Parto dagli spazi liberi e dai luoghi che contano per il cliente: collezioni di punti di interesse (supermercati, farmacie, scuole), raggi e isocrone a piedi o in auto, e una mappa interattiva da mandare.
 
 ![Mappe intelligenti](sito/mappa-intelligente.webp)
 
-### Espletamento
+**📋 Espletamento**
 Dal file dei tabulati l'elenco degli ordini da seguire, con gli stati a colori: Da iniziare, Incompleto, Inviato incompleto, Inviato. Filtri per agente e soggetto; si condivide con i colleghi: possono solo vedere o anche modificare.
 
 ![Espletamento](sito/espletamento.webp)
 
-### Parchi impianti
+**🪧 Parchi impianti**
 Il parco sempre aggiornato: chi è libero e chi è occupato, con codice, ubicazione, note e una foto per impianto. I parchi si salvano e si aggiornano; gli spazi liberi vanno al Lab e diventano brochure e mappa per il cliente.
 
 ![Parchi impianti](sito/parchi.webp)
 
-### Clienti
+**🧪 Clienti**
 Il testo del progetto scritto con l'AI, da rileggere, e la brochure, in sei passi: da stampare (A4, A3, pieghevole) o in PDF da mandare per mail, con mappa interattiva ed Excel.
 
 ![Clienti](sito/progetto.webp)
 
-### Pagina web
+**✨ Pagina web**
 Al cliente arriva un link a una pagina animata: gli impianti si accendono e disegnano la città, le infografiche si muovono, la mappa interattiva ha un bottone per ogni mezzo e l'elenco delle posizioni si sfoglia e si cerca.
 
-![Pagina web animata](sito/pagina-web.gif)
+![Pagina web](sito/pagina-web.webp)
 
-### GhostKit
+**👻 GhostKit**
 Il kit con tutti gli strumenti a portata di mano: agenda (calendario, promemoria che si ripetono, conto alla rovescia, rubrica, anche dentro Google Calendar), attività come su una bacheca con etichette e assegnazioni, note e testi pronti, pause e letture ad alta voce. Agenda e attività si condividono con un collega.
 
 ![GhostKit](sito/ghostkit.webp)
